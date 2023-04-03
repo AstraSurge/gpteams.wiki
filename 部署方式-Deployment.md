@@ -134,7 +134,7 @@ GOOGLE_APPLICATION_CREDENTIALS_JSON={"type":"service_account","project_id":"XXX"
 ```
 `ROOT_ACCOUNT`是你用来进入管理员页面的账号，可以填入你用来登录 GPTeams 的账号。
 
-启动命令：
+### 启动
 ```
 sudo docker run --name gpteams -d -p 8000:3002 --env-file env.list gpteams
 ```
@@ -284,7 +284,7 @@ GOOGLE_APPLICATION_CREDENTIALS_JSON={"type":"service_account","project_id":"XXX"
 
 `ROOT_ACCOUNT` is the account you will use to access the admin page. You can enter the same account you plan to use to log in to GPTeams.
 
-Launch command:
+### Launch
 ```
 sudo docker run --name gpteams -d -p 8000:3002 --env-file env.list gpteams
 ```
