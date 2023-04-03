@@ -1,0 +1,4 @@
+## ZH
+**GPTeams** 官方支持使用 **[docker](https://en.wikipedia.org/wiki/Docker_(software))** 和 **[Railway](https://railway.app/)** 来部署。这里的“官方”意味着每次发布新版本时都会测试基于 docker 和 Railway 的部署方式。同时也意味着如果你使用其他方式进行部署时遇到问题，将无法得到官方支持。
+## EN
+**GPTeams** officially supports using **[docker](https://en.wikipedia.org/wiki/Docker_(software))** and **[Railway](https://railway.app/)** for deployment. This means that every time a new version is released, deployment based on docker and Railway will be tested. At the same time, it also means that if you encounter problems when deploying using other methods, you will not be able to receive official support.
