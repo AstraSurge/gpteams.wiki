@@ -122,14 +122,14 @@ sudo docker pull ghcr.io/astrasurge/gpteams:latest
 ```
 将上文中获取到的环境变量保存到 env.list 文件中, env.list 示例：
 ```
-FIREBASE_API_KEY="XXX"
-FIREBASE_AUTH_DOMAIN="XXX.firebaseapp.com"
-FIREBASE_PROJECT_ID="XXX6"
-FIREBASE_STORAGE_BUCKET="XXX.appspot.com"
-FIREBASE_MESSAGING_SENDER_ID="XXX"
-FIREBASE_APP_ID="XXX"
-FIREBASE_MEASUREMENT_ID="XXX"
-ROOT_ACCOUNT="suiko@astrasurge.com"
+FIREBASE_API_KEY=XXX
+FIREBASE_AUTH_DOMAIN=XXX.firebaseapp.com
+FIREBASE_PROJECT_ID=XXX
+FIREBASE_STORAGE_BUCKET=XXX.appspot.com
+FIREBASE_MESSAGING_SENDER_ID=XXX
+FIREBASE_APP_ID=XXX
+FIREBASE_MEASUREMENT_ID=XXX
+ROOT_ACCOUNT=suiko@astrasurge.com
 GOOGLE_APPLICATION_CREDENTIALS_JSON={"type":"service_account","project_id":"XXX","private_key_id":"XXX","client_email":"XXX.gserviceaccount.com","client_id":"XXX","auth_uri":"XXX","token_uri":"https://oauth2.googleapis.com/token","auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs","client_x509_cert_url":"XXX"}
 ```
 `ROOT_ACCOUNT`是你用来进入管理员页面的账号，可以填入你用来登录 GPTeams 的账号。
@@ -271,14 +271,14 @@ sudo docker pull ghcr.io/astrasurge/gpteams:latest
 Save the environment variables obtained in the previous steps to a file named `env.list`. Here is an example of what `env.list` should look like:
 
 ```
-FIREBASE_API_KEY="XXX"
-FIREBASE_AUTH_DOMAIN="XXX.firebaseapp.com"
-FIREBASE_PROJECT_ID="XXX6"
-FIREBASE_STORAGE_BUCKET="XXX.appspot.com"
-FIREBASE_MESSAGING_SENDER_ID="XXX"
-FIREBASE_APP_ID="XXX"
-FIREBASE_MEASUREMENT_ID="XXX"
-ROOT_ACCOUNT="suiko@astrasurge.com"
+FIREBASE_API_KEY=XXX
+FIREBASE_AUTH_DOMAIN=XXX.firebaseapp.com
+FIREBASE_PROJECT_ID=XXX
+FIREBASE_STORAGE_BUCKET=XXX.appspot.com
+FIREBASE_MESSAGING_SENDER_ID=XXX
+FIREBASE_APP_ID=XXX
+FIREBASE_MEASUREMENT_ID=XXX
+ROOT_ACCOUNT=suiko@astrasurge.com
 GOOGLE_APPLICATION_CREDENTIALS_JSON={"type":"service_account","project_id":"XXX","private_key_id":"XXX","client_email":"XXX.gserviceaccount.com","client_id":"XXX","auth_uri":"XXX","token_uri":"https://oauth2.googleapis.com/token","auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs","client_x509_cert_url":"XXX"}
 ```
 
