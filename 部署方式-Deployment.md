@@ -136,7 +136,7 @@ GOOGLE_APPLICATION_CREDENTIALS_JSON={"type":"service_account","project_id":"XXX"
 
 ### 启动
 ```
-sudo docker run --name gpteams -d -p 8000:3002 --env-file env.list gpteams
+sudo docker run --name gpteams -d -p 8000:3002 --env-file env.list ghcr.io/astrasurge/gpteams
 ```
 此时你应该已经成功部署了 GPTeams, 之后请不要忘记登录网站在 admin 页面配置 OpenAI API key 与 黑/白名单。
 
@@ -286,6 +286,6 @@ GOOGLE_APPLICATION_CREDENTIALS_JSON={"type":"service_account","project_id":"XXX"
 
 ### Launch
 ```
-sudo docker run --name gpteams -d -p 8000:3002 --env-file env.list gpteams
+sudo docker run --name gpteams -d -p 8000:3002 --env-file env.list ghcr.io/astrasurge/gpteams
 ```
 You should have successfully deployed GPTeams at this point. Don't forget to log in to the website and configure the OpenAI API key and black/white list in the admin page.
